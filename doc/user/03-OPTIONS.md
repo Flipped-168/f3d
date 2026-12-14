@@ -21,7 +21,7 @@ Instead of showing a render view and render to it, _render directly into a video
 
 ### `--no-background` (_bool_, default: `false`)
 
-Use with --output to output a png file with a transparent background.
+Use with `--output` or when taking a screenshot so the image has a transparent background. Minimal screenshots always use a transparent background.
 
 ### `--no-cache` (_bool_, default: `false`)
 
@@ -357,9 +357,9 @@ Show armature if present.
 
 Select the scene camera to use when available in the file. Automatically computed by default.
 
-### `-k`, `--interaction-style=<default|trackball|2d>` (_string_, default: `default`)
+### `-k`, `--interaction-style=<default|trackball|2d|rotate_only>` (_string_, default: `default`)
 
-Set the interaction style. `default` uses standard 3D interaction, `trackball` enables trackball interaction, `2d` enables 2D interaction mode (pan/zoom only, no rotation). In `2d` mode, the default camera zoom factor is `1.0` (no padding) instead of `0.9`.
+Set the interaction style. `default` uses standard 3D interaction, `trackball` enables trackball interaction, `2d` enables 2D interaction mode (pan/zoom only, no rotation), `rotate_only` enables rotate only mode (no spin, pan, or dolly). In `2d` mode, the default camera zoom factor is `1.0` (no padding) instead of `0.9`.
 
 ### `--invert-zoom` (_bool_, default: `false`)
 
